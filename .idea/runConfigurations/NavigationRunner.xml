@@ -9,7 +9,7 @@
       que necesita el cliente HTTP de Selenium con un socket AF_UNIX dentro de %TEMP%,
       y en esta maquina esa carpeta los bloquea ("Unable to establish loopback connection").
     -->
-    <option name="VM_PARAMETERS" value="-Djdk.net.unixdomain.tmpdir=$PROJECT_DIR$/target" />
+    <option name="VM_PARAMETERS" value="-Djdk.net.unixdomain.tmpdir=&quot;$PROJECT_DIR$/target&quot;" />
     <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
     <method v="2">
       <option name="Make" enabled="true" />

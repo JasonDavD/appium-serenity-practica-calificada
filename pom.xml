@@ -152,7 +152,7 @@
                       "IOException: Unable to establish loopback connection".
                       Se redirige esa ruta a target/ para que la sesion de Appium pueda crearse.
                     -->
-                    <argLine>-Djdk.net.unixdomain.tmpdir=${project.build.directory}</argLine>
+                    <argLine>-Djdk.net.unixdomain.tmpdir="${project.build.directory}"</argLine>
                 </configuration>
                 <executions>
                     <execution>
