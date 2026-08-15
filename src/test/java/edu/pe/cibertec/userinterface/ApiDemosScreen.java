@@ -14,4 +14,18 @@ public class ApiDemosScreen {
                 .located(By.xpath("//android.widget.TextView[@text='" + nombre + "' or @content-desc='" + nombre + "']"));
 
     }
+
+    public static Target campoDialogo() {
+        // EditTextPreference de Android usa el id de sistema "android:id/edit"
+        // para el campo de texto dentro del dialogo (AlertDialog nativo).
+        return Target.the("campo de texto del dialogo")
+                .located(By.id("android:id/edit"));
+    }
+
+    public static Target botonConfirmarDialogo() {
+        // "android:id/button1" es el boton positivo (OK) estandar de los
+        // AlertDialog de Android; "button2" seria Cancelar.
+        return Target.the("boton OK del dialogo")
+                .located(By.id("android:id/button1"));
+    }
 }
