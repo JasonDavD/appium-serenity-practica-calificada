@@ -2,6 +2,7 @@ package edu.pe.cibertec.stepdefinitions;
 
 import edu.pe.cibertec.questions.OpcionVisible;
 import edu.pe.cibertec.tasks.IngresarASeccion;
+import edu.pe.cibertec.tasks.RegresarAPantallaAnterior;
 import io.cucumber.java.Before;
 import io.cucumber.java.es.Cuando;
 import io.cucumber.java.es.Dado;
@@ -37,6 +38,13 @@ public class NavegacionStepDefinitions {
     public void deberia_visualizar_la_opcion(String opcion){
         OnStage.theActorInTheSpotlight().should(
             seeThat(OpcionVisible.llamada(opcion), is(true))
+        );
+    }
+
+    @Cuando("regresa a la pantalla anterior")
+    public void regresa_a_la_pantalla_anterior(){
+        OnStage.theActorInTheSpotlight().attemptsTo(
+                RegresarAPantallaAnterior.llamada()
         );
     }
 
